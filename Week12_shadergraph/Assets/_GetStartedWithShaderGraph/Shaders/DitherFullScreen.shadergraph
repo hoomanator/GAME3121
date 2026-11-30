@@ -147,15 +147,15 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 0.0,
-            "y": 0.0
+            "x": 686.0,
+            "y": 1523.9998779296875
         },
         "m_Blocks": []
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 684.0,
-            "y": 1344.5
+            "x": 668.5,
+            "y": 1771.4998779296875
         },
         "m_Blocks": [
             {
@@ -347,10 +347,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -443.0,
-            "y": 769.5,
+            "x": -465.9999694824219,
+            "y": 1317.5,
             "width": 154.0,
-            "height": 34.0
+            "height": 33.9998779296875
         }
     },
     "m_Slots": [
@@ -628,9 +628,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -515.5,
-            "y": 968.5,
-            "width": 208.0,
+            "x": -714.9999389648438,
+            "y": 1301.9998779296875,
+            "width": 208.00003051757813,
             "height": 311.5
         }
     },
